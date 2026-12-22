@@ -26,6 +26,13 @@ const schematic = cls => `<svg class="schematic ${cls}" viewBox="0 0 1200 520" p
 <circle class="dash" cx="1010" cy="240" r="110"/><circle class="dash" cx="180" cy="400" r="80"/>
 <circle cx="330" cy="250" r="9"/><circle cx="640" cy="130" r="9"/><circle cx="760" cy="470" r="7"/><circle cx="330" cy="180" r="7"/><circle cx="1010" cy="240" r="14"/><circle cx="1010" cy="240" r="5"/></svg>`;
 
+/* The plane and ship that follow a path as the visitor scrolls. */
+const ROUTE = `<svg id="route" aria-hidden="true"><path class="base"/><path class="trail"/></svg>
+<div id="craft" aria-hidden="true">
+  <svg class="plane" viewBox="0 0 40 40"><path d="M20 2.500c1.700 0 2.800 3 2.800 7.200v5.300L37 23.500v3.800l-14.200-4.200-.5 8.400 5.200 3.700v2.800L20 35.800 12.500 38v-2.800l5.200-3.700-.5-8.400L3 27.300v-3.800L17.200 15V9.700c0-4.200 1.100-7.200 2.800-7.200z" fill="#f05a28" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+  <svg class="ship" viewBox="0 0 40 40"><path d="M20 1.500c5 5.500 7.500 10.500 7.500 15.500v17.500a4 4 0 01-4 4h-7a4 4 0 01-4-4V17c0-5 2.500-10 7.500-15.500z" fill="#231f20" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><rect x="15.200" y="15" width="9.600" height="4.600" rx="1" fill="#f05a28"/><rect x="15.200" y="20.800" width="9.600" height="4.600" rx="1" fill="#fff"/><rect x="15.200" y="26.600" width="9.600" height="4.600" rx="1" fill="#f05a28"/><rect x="16.500" y="33" width="7" height="2.600" rx="1" fill="#fff"/></svg>
+</div>`;
+
 function render(content, lang, opts) {
   opts = Object.assign({ preview: false, live: false, isStatic: false, baseUrl: 'https://siacargoservice.com', retentionDays: 180 }, opts);
   const t = strings[lang], other = lang === 'en' ? 'lv' : 'en';
@@ -150,6 +157,7 @@ ${opts.preview ? `<p class="preview-bar">${esc(t.previewBar)}</p>` : ''}
 <button type="button" id="burger" aria-expanded="false" aria-controls="nav"><span>${esc(t.menu)}</span><i aria-hidden="true"></i></button>
 <nav id="nav" aria-label="${esc(t.nav)}">${links.map(([id, n]) => `<a href="${home}#${id}">${esc(n)}</a>`).join('')}</nav>
 <div class="langs" role="group" aria-label="${esc(t.langNav)}">${pick('lv')}<span aria-hidden="true">/</span>${pick('en')}</div></div></header>
+${intro ? ROUTE : ''}
 <main id="main">${main}</main>
 <footer><div class="wrap foot"><p>© <span>${new Date().getFullYear()}</span> Cargo Services SIA. ${esc(t.rights)}</p>${opts.live ? '' : `<p>${esc(t.preview)}</p>`}<p><a href="privacy.html">${esc(t.privacyH)}</a><a href="#top">${esc(t.top)}</a></p></div></footer>
 ${data || ''}<script src="../assets/site.js" defer></script>

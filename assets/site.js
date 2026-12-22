@@ -47,6 +47,68 @@
   var data = JSON.parse($('mapData').textContent), ui = JSON.parse($('ui').textContent), loc = {}, lane = {};
   data.locations.forEach(function(l){ loc[l.id] = l; }); data.lanes.forEach(function(l){ lane[l.id] = l; });
 
+  /* ----- scroll route: a plane follows the path going down, a ship going up ----- */
+  (function(){
+  var route = document.getElementById('route'), base = route.querySelector('.base'), trail = route.querySelector('.trail'), craft = document.getElementById('craft');
+  var pts = [], total = 0, cur = 0, target = 0, dir = 1, lastY = window.scrollY, raf = 0, builtW = 0, builtH = 0;
+  function buildRoute(){
+    var w = document.documentElement.clientWidth, docH = document.querySelector('footer').offsetTop;
+    if (w === builtW && docH === builtH) return;
+    builtW = w; builtH = docH;
+    route.setAttribute('viewBox', '0 0 ' + w + ' ' + docH);
+    route.style.height = docH + 'px';
+    var g = Math.max(20, (w - 1160) / 2 + 24), xl = Math.max(14, g / 2), xr = w - xl;
+    craft.classList.toggle('sm', g < 70);
+    var secs = [].slice.call(document.querySelectorAll('main > *'));
+    var x = xr, d = 'M' + x + ' 100';
+    for (var i = 0; i < secs.length - 1; i++){
+      var c = secs[i].offsetTop + secs[i].offsetHeight - 30, nx = x === xr ? xl : xr;
+      d += 'L' + x + ' ' + (c - 44) + 'C' + x + ' ' + c + ' ' + nx + ' ' + c + ' ' + nx + ' ' + (c + 44);
+      x = nx;
+    }
+    d += 'L' + x + ' ' + (docH - 50);
+    base.setAttribute('d', d); trail.setAttribute('d', d);
+    total = base.getTotalLength();
+    var n = Math.ceil(total / 6); pts = [];
+    for (var j = 0; j <= n; j++){ var p = base.getPointAtLength(total * j / n); pts.push([p.x, p.y]); }
+    trail.style.strokeDasharray = total;
+    target = targetIdx(); cur = target; place();
+  }
+  function targetIdx(){
+    var vh = window.innerHeight, max = document.documentElement.scrollHeight - vh;
+    var p = max > 0 ? Math.min(1, window.scrollY / max) : 0, ty = window.scrollY + vh * (.28 + .44 * p);
+    var lo = 0, hi = pts.length - 1;
+    while (lo < hi){ var mid = (lo + hi) >> 1; if (pts[mid][1] < ty) lo = mid + 1; else hi = mid; }
+    return lo;
+  }
+  function place(){
+    if (!pts.length) return;
+    var last = pts.length - 1, i = Math.max(0, Math.min(last, Math.round(cur)));
+    var a = pts[Math.max(0, i - 3)], b = pts[Math.min(last, i + 3)], p = pts[i];
+    var ang = Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI + 90 + (dir < 0 ? 180 : 0);
+    craft.style.transform = 'translate(' + p[0].toFixed(1) + 'px,' + p[1].toFixed(1) + 'px) rotate(' + ang.toFixed(1) + 'deg)';
+    trail.style.strokeDashoffset = (total * (1 - i / last)).toFixed(1);
+  }
+  function frame(){
+    raf = 0;
+    var diff = target - cur;
+    if (calm || Math.abs(diff) < .6) cur = target; else cur += diff * .13;
+    place();
+    if (cur !== target) raf = requestAnimationFrame(frame);
+  }
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY;
+    if (Math.abs(y - lastY) > 2){ dir = y > lastY ? 1 : -1; craft.classList.toggle('up', dir < 0); lastY = y; }
+    target = targetIdx();
+    if (!raf) raf = requestAnimationFrame(frame);
+  }, {passive:true});
+  buildRoute();
+  window.addEventListener('load', buildRoute);
+  window.addEventListener('resize', buildRoute);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(buildRoute);
+  if ('ResizeObserver' in window) new ResizeObserver(buildRoute).observe(document.querySelector('main'));
+  })();
+
   /* ----- cold chain filters ----- */
   var cType = $('c-type'), cProv = $('c-prov'), cLane = $('c-lane'), noneText = $('coldNone').dataset.text;
   $('coldFilters').hidden = false;

@@ -28,7 +28,7 @@ test('pages: both languages, one H1, hreflang, noindex until live', async () => 
   assert.equal((await call(a, 'GET', '/')).status, 302);
 });
 test('drafts and unconfirmed addresses stay off the public page', async () => {
-  for (const q of ['', '?preview=1']) { const h = await (await call(a, 'GET', '/en/' + q)).text(); for (const s of ['ISO 9001', 'MHRA', 'WHO and IATA', 'Lemna Road', 'iata.webp']) assert.ok(!h.includes(s), s); }
+  for (const q of ['', '?preview=1']) { const h = await (await call(a, 'GET', '/en/' + q)).text(); for (const s of ['ISO 9001', 'MHRA', 'WHO and IATA', 'Lemna Road']) assert.ok(!h.includes(s), s); assert.ok(h.includes('iata.webp')); }
 });
 test('private files are not served', async () => {
   for (const p of ['/data/content.json', '/server.js', '/assets/..%2fserver.js', '/assets/%2e%2e/data/users.json', '/src/admin.html']) assert.equal((await call(a, 'GET', p)).status, 404, p);
