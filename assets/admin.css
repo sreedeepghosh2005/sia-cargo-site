@@ -1,0 +1,10 @@
+main.wrap{padding-top:36px;padding-bottom:80px}.bar{justify-content:space-between}.who{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+main h1{font-size:30px;margin-bottom:20px}.card{max-width:440px}.card label,.edit label{display:block;font-weight:700;color:var(--ink);margin-bottom:16px;font-size:16px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 22px;border-bottom:1px solid var(--line);margin-bottom:26px}.tabs button{background:none;border:0;border-bottom:4px solid transparent;font:700 16px Arial,sans-serif;min-height:46px;padding:0;cursor:pointer;color:var(--ink)}.tabs button[aria-pressed=true]{border-color:var(--orange)}
+.row{border-top:1px solid var(--line);padding:16px 0;display:flex;justify-content:space-between;gap:24px;align-items:flex-start}.row>div:first-child{min-width:0;overflow-wrap:anywhere}.row small{font-size:15px;display:block}.acts{display:flex;gap:18px;flex:none;flex-wrap:wrap;justify-content:flex-end}
+.st{font-size:14px;font-weight:700;padding:3px 8px;border-radius:3px;background:var(--yellow);color:var(--ink);display:inline-block;margin:6px 6px 0 0}.st.ok{background:#d6efdd}.st.bad{background:#f9d6d3}
+.msg{padding:12px 16px;margin-bottom:18px;background:#d6efdd;color:var(--ink)}.msg.bad{background:#f9d6d3}.msg:empty{display:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:14px}.edit .cols{display:grid;grid-template-columns:1fr 1fr;gap:36px}.edit legend{margin-bottom:12px}
+.edit .checks{display:flex;flex-wrap:wrap;gap:4px 20px;margin-bottom:16px}.edit .checks label,.edit label.flag{display:flex;gap:9px;align-items:center;min-height:40px;font-weight:400;margin:0}.edit [type=checkbox]{width:20px;min-height:20px;height:20px;margin:0}
+.q{display:grid;grid-template-columns:180px 1fr;gap:4px 16px;margin-top:10px}.q dt{font-weight:700}.q dd{white-space:pre-wrap}
+@media(max-width:700px){.edit .cols{grid-template-columns:1fr;gap:0}.row{flex-direction:column}.acts{justify-content:flex-start}.q{grid-template-columns:1fr}#email{display:none}}

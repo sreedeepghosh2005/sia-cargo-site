@@ -1,0 +1,19 @@
+{
+  "name": "sia-cargo-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cargo Services SIA website, English and Latvian, with quote inquiries and an editor",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "MAIL_MODE=file node server.js",
+    "build": "node tools/build.js",
+    "add-user": "node tools/add-user.js",
+    "test": "node --test tools/site.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.10"
+  }
+}

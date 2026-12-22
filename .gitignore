@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+data/users.json
+data/inquiries.json
+data/outbox/
+*.tmp

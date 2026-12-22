@@ -1,0 +1,1061 @@
+{
+  "services": [
+    {
+      "id": "pickup",
+      "icon": "truck",
+      "text": {
+        "en": {
+          "title": "Pick-up services",
+          "body": "We arrange contracted, calibrated temperature-controlled trucks for part loads (LCL/LTL). GDP-trained drivers collect the cargo.\nShipment reports document the journey from pickup to delivery."
+        },
+        "lv": {
+          "title": "Kravas savākšana",
+          "body": "Nodrošinām līgtus, kalibrētus temperatūras kontroles kravas automobiļus daļējām kravām (LCL/LTL). Kravu savāc GDP apmācīti vadītāji.\nSūtījuma atskaites dokumentē ceļu no saņemšanas līdz piegādei."
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "delivery",
+      "icon": "modes",
+      "text": {
+        "en": {
+          "title": "Multi-modal delivery",
+          "body": "Road: Temperature-controlled LTL and FTL\nSea: Dry LCL and dry or reefer FCL\nAir: Temperature-controlled freight, Envirotainer units and insulated boxes\nRail: Dry or bulk cargo with temperature control where available\nCourier: Time-sensitive deliveries"
+        },
+        "lv": {
+          "title": "Multimodāla piegāde",
+          "body": "Auto: LTL un FTL kravas ar temperatūras kontroli\nJūra: Sausas LCL kravas un sausas vai refrižeratora FCL kravas\nGaiss: Kravas ar temperatūras kontroli, Envirotainer konteineri un izolētas kastes\nDzelzceļš: Sausas vai beramkravas, kur iespējams, ar temperatūras kontroli\nKurjers: Steidzamas piegādes"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "storage",
+      "icon": "store",
+      "text": {
+        "en": {
+          "title": "Storage & hub services",
+          "body": "In Riga, choose bonded or non-bonded storage in dry or temperature-controlled zones. We record temperatures, sort by batch, label, palletise and arrange customs clearance."
+        },
+        "lv": {
+          "title": "Glabāšana un centru pakalpojumi",
+          "body": "Rīgā izvēlieties glabāšanu muitas vai parastā noliktavā, sausā vai temperatūras kontroles zonā. Mēs reģistrējam temperatūru, šķirojam pa partijām, marķējam, paletizējam un kārtojam muitošanu."
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "uk-warehouse",
+      "icon": "store",
+      "text": {
+        "en": {
+          "title": "UK warehouses",
+          "body": "Ask about UK warehouses with an MHRA wholesale distribution authorisation (WDA)."
+        },
+        "lv": {
+          "title": "Noliktavas Apvienotajā Karalistē",
+          "body": "Jautājiet par noliktavām Apvienotajā Karalistē ar MHRA vairumtirdzniecības atļauju (WDA)."
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Identify the warehouse operator and confirm the authorisation before you publish.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    }
+  ],
+  "coldchain": [
+    {
+      "id": "wraps",
+      "providers": [
+        "Silverskin",
+        "TYVEK"
+      ],
+      "lanes": [],
+      "text": {
+        "en": {
+          "title": "Thermal wraps",
+          "body": "Silverskin and TYVEK wraps help protect ambient shipments at 15–25°C and provide short-term protection for chilled loads during handling.",
+          "risk": "Short exposure on the ramp or loading dock"
+        },
+        "lv": {
+          "title": "Termopārklāji",
+          "body": "Silverskin un TYVEK pārklāji palīdz aizsargāt sūtījumus 15–25°C temperatūrā un apstrādes laikā īslaicīgi aizsargā dzesētas kravas.",
+          "risk": "Īslaicīgu iedarbību uz perona vai iekraušanas rampas"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "boxes",
+      "providers": [
+        "Kalibox",
+        "Softbox",
+        "Temax"
+      ],
+      "lanes": [],
+      "text": {
+        "en": {
+          "title": "Isothermic boxes",
+          "body": "Kalibox, Softbox and Temax insulated boxes can offer up to 96–120 hours of protection, depending on the qualified pack-out and ambient conditions.",
+          "risk": "Outside temperature swings and delays in transit"
+        },
+        "lv": {
+          "title": "Izotermiskās kastes",
+          "body": "Kalibox, Softbox un Temax izolētās kastes var nodrošināt aizsardzību līdz 96–120 stundām atkarībā no kvalificētā iepakojuma un apkārtējiem apstākļiem.",
+          "risk": "Āra temperatūras svārstībām un kavējumiem ceļā"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "containers",
+      "providers": [
+        "Envirotainer"
+      ],
+      "lanes": [],
+      "text": {
+        "en": {
+          "title": "Active / passive containers",
+          "body": "Ask about Envirotainer units and other systems using dry ice, electric cooling or phase-change materials (PCM), depending on the model.",
+          "risk": "Loss of the set temperature on longer journeys"
+        },
+        "lv": {
+          "title": "Aktīvie / pasīvie konteineri",
+          "body": "Jautājiet par Envirotainer konteineriem un citām sistēmām, kurās atkarībā no modeļa izmanto sauso ledu, elektrisko dzesēšanu vai fāžu pārejas materiālus (PCM).",
+          "risk": "Iestatītās temperatūras zudumu garākos pārvadājumos"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "monitoring",
+      "providers": [
+        "Sensitech",
+        "Cryopak"
+      ],
+      "lanes": [],
+      "text": {
+        "en": {
+          "title": "Monitoring & compliance",
+          "body": "Choose Sensitech, Cryopak or your own data logger. We arrange labelling, EU certificates of origin, phytosanitary certificates and certified cargo incineration where applicable.",
+          "risk": "Unseen temperature changes and missing documents"
+        },
+        "lv": {
+          "title": "Uzraudzība un atbilstība",
+          "body": "Izvēlieties Sensitech, Cryopak vai savu datu reģistratoru. Ja nepieciešams, kārtojam marķēšanu, ES izcelsmes sertifikātus, fitosanitāros sertifikātus un sertificētu kravas sadedzināšanu.",
+          "risk": "Nepamanītām temperatūras izmaiņām un trūkstošiem dokumentiem"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    }
+  ],
+  "locations": [
+    {
+      "id": "riga",
+      "kind": "hq",
+      "x": 610,
+      "y": 190,
+      "text": {
+        "en": {
+          "city": "Riga",
+          "country": "Latvia"
+        },
+        "lv": {
+          "city": "Rīga",
+          "country": "Latvija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "feltham",
+      "kind": "hub",
+      "x": 300,
+      "y": 210,
+      "text": {
+        "en": {
+          "city": "Feltham / Reading",
+          "country": "UK"
+        },
+        "lv": {
+          "city": "Feltema / Redinga",
+          "country": "Apvienotā Karaliste"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "dublin",
+      "kind": "hub",
+      "x": 150,
+      "y": 110,
+      "text": {
+        "en": {
+          "city": "Dublin",
+          "country": "Ireland"
+        },
+        "lv": {
+          "city": "Dublina",
+          "country": "Īrija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "amsterdam",
+      "kind": "hub",
+      "x": 420,
+      "y": 100,
+      "text": {
+        "en": {
+          "city": "Amsterdam",
+          "country": "Netherlands"
+        },
+        "lv": {
+          "city": "Amsterdama",
+          "country": "Nīderlande"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "roissy",
+      "kind": "hub",
+      "x": 350,
+      "y": 330,
+      "text": {
+        "en": {
+          "city": "Roissy",
+          "country": "France"
+        },
+        "lv": {
+          "city": "Ruasī",
+          "country": "Francija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "dusseldorf",
+      "kind": "hub",
+      "x": 480,
+      "y": 270,
+      "text": {
+        "en": {
+          "city": "Düsseldorf",
+          "country": "Germany"
+        },
+        "lv": {
+          "city": "Diseldorfa",
+          "country": "Vācija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "rio",
+      "kind": "hub",
+      "x": 140,
+      "y": 440,
+      "text": {
+        "en": {
+          "city": "Rio de Janeiro",
+          "country": "Brazil"
+        },
+        "lv": {
+          "city": "Riodežaneiro",
+          "country": "Brazīlija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "delhi",
+      "kind": "hub",
+      "x": 1050,
+      "y": 300,
+      "text": {
+        "en": {
+          "city": "New Delhi",
+          "country": "India"
+        },
+        "lv": {
+          "city": "Ņūdeli",
+          "country": "Indija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "kyiv",
+      "kind": "destination",
+      "x": 740,
+      "y": 110,
+      "text": {
+        "en": {
+          "city": "Kyiv",
+          "country": "Ukraine"
+        },
+        "lv": {
+          "city": "Kijiva",
+          "country": "Ukraina"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "tashkent",
+      "kind": "destination",
+      "x": 880,
+      "y": 190,
+      "text": {
+        "en": {
+          "city": "Tashkent",
+          "country": "Uzbekistan"
+        },
+        "lv": {
+          "city": "Taškenta",
+          "country": "Uzbekistāna"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "almaty",
+      "kind": "destination",
+      "x": 1030,
+      "y": 110,
+      "text": {
+        "en": {
+          "city": "Almaty",
+          "country": "Kazakhstan"
+        },
+        "lv": {
+          "city": "Almati",
+          "country": "Kazahstāna"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "dubai",
+      "kind": "origin",
+      "x": 710,
+      "y": 410,
+      "text": {
+        "en": {
+          "city": "Dubai",
+          "country": "UAE"
+        },
+        "lv": {
+          "city": "Dubaija",
+          "country": "AAE"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "mundra",
+      "kind": "origin",
+      "x": 870,
+      "y": 340,
+      "text": {
+        "en": {
+          "city": "Mundra",
+          "country": "India"
+        },
+        "lv": {
+          "city": "Mundra",
+          "country": "Indija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "nhava-sheva",
+      "kind": "origin",
+      "x": 890,
+      "y": 460,
+      "text": {
+        "en": {
+          "city": "Nhava Sheva",
+          "country": "India"
+        },
+        "lv": {
+          "city": "Nava Ševa",
+          "country": "Indija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "chennai",
+      "kind": "origin",
+      "x": 1050,
+      "y": 430,
+      "text": {
+        "en": {
+          "city": "Chennai",
+          "country": "India"
+        },
+        "lv": {
+          "city": "Čennai",
+          "country": "Indija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "europe-world",
+      "from": [
+        "riga",
+        "feltham",
+        "dublin",
+        "amsterdam",
+        "roissy",
+        "dusseldorf"
+      ],
+      "via": "",
+      "to": [
+        "dubai"
+      ],
+      "text": {
+        "en": {
+          "title": "Europe / UK / Ireland to and from Canada, the Middle East, Africa and Southeast Asia"
+        },
+        "lv": {
+          "title": "Eiropa / Apvienotā Karaliste / Īrija – Kanāda, Tuvie Austrumi, Āfrika un Dienvidaustrumāzija (abos virzienos)"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "uae-cee",
+      "from": [
+        "dubai"
+      ],
+      "via": "",
+      "to": [
+        "riga"
+      ],
+      "text": {
+        "en": {
+          "title": "UAE to and from Central & Eastern Europe"
+        },
+        "lv": {
+          "title": "AAE – Centrāleiropa un Austrumeiropa (abos virzienos)"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "india-cis",
+      "from": [
+        "mundra",
+        "delhi",
+        "nhava-sheva",
+        "chennai"
+      ],
+      "via": "riga",
+      "to": [
+        "tashkent",
+        "almaty",
+        "kyiv"
+      ],
+      "text": {
+        "en": {
+          "title": "India via Riga to Tashkent (Uzbekistan), Almaty (Kazakhstan) and Kyiv (Ukraine)"
+        },
+        "lv": {
+          "title": "Indija caur Rīgu uz Taškentu (Uzbekistāna), Almati (Kazahstāna) un Kijivu (Ukraina)"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "latam",
+      "from": [
+        "rio"
+      ],
+      "via": "",
+      "to": [],
+      "text": {
+        "en": {
+          "title": "Brazil / Argentina to and from Latin America"
+        },
+        "lv": {
+          "title": "Brazīlija / Argentīna – Latīņamerika (abos virzienos)"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Check the wording. Brazil and Argentina are already in Latin America.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "oceania-me",
+      "from": [],
+      "via": "",
+      "to": [
+        "dubai"
+      ],
+      "text": {
+        "en": {
+          "title": "Australia / New Zealand to and from the Middle East"
+        },
+        "lv": {
+          "title": "Austrālija / Jaunzēlande – Tuvie Austrumi (abos virzienos)"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "namerica",
+      "from": [],
+      "via": "",
+      "to": [
+        "feltham"
+      ],
+      "text": {
+        "en": {
+          "title": "USA / Canada to and from the UK or Thailand"
+        },
+        "lv": {
+          "title": "ASV / Kanāda – Apvienotā Karaliste vai Taizeme (abos virzienos)"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    }
+  ],
+  "offices": [
+    {
+      "id": "riga",
+      "address": "Udens street 12-5, Riga, LV-1007, Latvia",
+      "addressConfirmed": true,
+      "head": true,
+      "phone": "+371 67692400",
+      "email": "info@siacargoservice.com",
+      "text": {
+        "en": {
+          "city": "Riga",
+          "country": "Latvia"
+        },
+        "lv": {
+          "city": "Rīga",
+          "country": "Latvija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "vilnius",
+      "address": "Jurgio Dobkeviciaus str 7, LT-02189 Vilnius",
+      "addressConfirmed": false,
+      "head": false,
+      "phone": "",
+      "email": "",
+      "text": {
+        "en": {
+          "city": "Vilnius",
+          "country": "Lithuania"
+        },
+        "lv": {
+          "city": "Viļņa",
+          "country": "Lietuva"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Confirm the address with the local team, then turn on \"Address confirmed\".",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "dublin",
+      "address": "Damastown Industrial Park, Dublin 15",
+      "addressConfirmed": false,
+      "head": false,
+      "phone": "",
+      "email": "",
+      "text": {
+        "en": {
+          "city": "Dublin",
+          "country": "Ireland"
+        },
+        "lv": {
+          "city": "Dublina",
+          "country": "Īrija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Confirm the address with the local team, then turn on \"Address confirmed\".",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "dusseldorf",
+      "address": "Heltorfer Strasse 18, 40472 Düsseldorf",
+      "addressConfirmed": false,
+      "head": false,
+      "phone": "",
+      "email": "",
+      "text": {
+        "en": {
+          "city": "Düsseldorf",
+          "country": "Germany"
+        },
+        "lv": {
+          "city": "Diseldorfa",
+          "country": "Vācija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Confirm the address with the local team, then turn on \"Address confirmed\".",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "rio",
+      "address": "Sala 207, Teca, Rio de Janeiro",
+      "addressConfirmed": false,
+      "head": false,
+      "phone": "",
+      "email": "",
+      "text": {
+        "en": {
+          "city": "Rio de Janeiro",
+          "country": "Brazil"
+        },
+        "lv": {
+          "city": "Riodežaneiro",
+          "country": "Brazīlija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Confirm the address with the local team, then turn on \"Address confirmed\".",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "london",
+      "address": "3 Lemna Road, London, E11 1JL",
+      "addressConfirmed": false,
+      "head": false,
+      "phone": "",
+      "email": "",
+      "text": {
+        "en": {
+          "city": "London",
+          "country": "UK"
+        },
+        "lv": {
+          "city": "Londona",
+          "country": "Apvienotā Karaliste"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Confirm the address with the local team, then turn on \"Address confirmed\".",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "roissy",
+      "address": "4 rue du Meunier, 95724 Roissy",
+      "addressConfirmed": false,
+      "head": false,
+      "phone": "",
+      "email": "",
+      "text": {
+        "en": {
+          "city": "Roissy",
+          "country": "France"
+        },
+        "lv": {
+          "city": "Ruasī",
+          "country": "Francija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Confirm the address with the local team, then turn on \"Address confirmed\".",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "delhi",
+      "address": "Cargo Services Pvt Ltd, Dwarka, New Delhi 110075",
+      "addressConfirmed": false,
+      "head": false,
+      "phone": "",
+      "email": "",
+      "text": {
+        "en": {
+          "city": "New Delhi",
+          "country": "India"
+        },
+        "lv": {
+          "city": "Ņūdeli",
+          "country": "Indija"
+        }
+      },
+      "status": {
+        "en": "published",
+        "lv": "published"
+      },
+      "owner": "",
+      "note": "Confirm the address with the local team, then turn on \"Address confirmed\".",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    }
+  ],
+  "credentials": [
+    {
+      "id": "guidelines",
+      "kind": "statement",
+      "image": "",
+      "text": {
+        "en": {
+          "title": "Our operations comply with applicable GDP, WHO and IATA guidelines."
+        },
+        "lv": {
+          "title": "Mūsu darbība atbilst piemērojamām GDP, PVO un IATA vadlīnijām."
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Confirm the scope with the quality lead.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "iata",
+      "kind": "logo",
+      "image": "iata.webp",
+      "text": {
+        "en": {
+          "title": "IATA"
+        },
+        "lv": {
+          "title": "IATA"
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Confirm membership and permission to use the mark.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "fiata",
+      "kind": "logo",
+      "image": "fiata.webp",
+      "text": {
+        "en": {
+          "title": "FIATA"
+        },
+        "lv": {
+          "title": "FIATA"
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Confirm membership and permission to use the mark.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "laff",
+      "kind": "logo",
+      "image": "laff.webp",
+      "text": {
+        "en": {
+          "title": "LAFF"
+        },
+        "lv": {
+          "title": "LAFF"
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Confirm membership and permission to use the mark.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "ltrk",
+      "kind": "logo",
+      "image": "",
+      "text": {
+        "en": {
+          "title": "LTRK"
+        },
+        "lv": {
+          "title": "LTRK"
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Confirm membership and permission to use the mark.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "wca",
+      "kind": "logo",
+      "image": "wca.webp",
+      "text": {
+        "en": {
+          "title": "WCA Inter Global"
+        },
+        "lv": {
+          "title": "WCA Inter Global"
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Confirm membership and permission to use the mark.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    },
+    {
+      "id": "iso9001",
+      "kind": "statement",
+      "image": "",
+      "text": {
+        "en": {
+          "title": "ISO 9001 certification in process"
+        },
+        "lv": {
+          "title": "Notiek ISO 9001 sertifikācija"
+        }
+      },
+      "status": {
+        "en": "draft",
+        "lv": "draft"
+      },
+      "owner": "",
+      "note": "Confirm the ISO project status.",
+      "updatedAt": "2026-12-22T00:00:00.000Z",
+      "updatedBy": "guide"
+    }
+  ]
+}
